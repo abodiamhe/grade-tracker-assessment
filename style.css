@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #444;
+  background-color: #f3f3f3;
+  height: 100vh;
+  padding: 2rem;
+  font-size: 1.6rem;
+  place-items: center;
+}
+
+.form {
+  place-items: center;
+  text-align: center;
+}
+
+.form_group {
+  display: flex;
+} 
+
+.input_group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: .4rem;
+}
+
+span {
+  margin-top: 2rem;
+}
+
+input {
+  border: none;
+  padding: 0.5rem 2rem;
+  font-size: 1.6rem;
+  font-family: inherit;
+  text-align: center;
+  max-width: 30rem;
+  border-radius: 10rem;
+  margin-right: 1rem;
+  color: inherit;
+  border: 1px solid #fff;
+  transition: all 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #ccc;
+}
+
+input::placeholder {
+  color: #bbb;
+}
+
+.btn {
+  border: none;
+  background: none;
+  font-size: 1.8rem;
+  color: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+  align-self: center;
+  justify-self: center;
+}
+
+.btn:hover,
+.btn:focus  {
+  outline: none;
+  color: #777;
+}
+
+.grade {
+  margin-top: 4rem;
+  background-color: white;
+  padding: 1rem; 
+}
+
+#gradeEl {
+  font-size: 2rem;
+}
+
+.student_heading {
+  display: flex; 
+  gap: 5rem; 
+}
+
+.student_heading p {
+  font-weight: 400;
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+.student_group {
+  display: flex;
+  gap: 5rem;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 600px;
+  border: 1px solid #333;
+  font-family: Arial, sans-serif;
+  padding: 12px;
+}
+
+.table_head {
+  margin-top: 2rem;
+}

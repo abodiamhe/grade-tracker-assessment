@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="stylesheet" href="style.css">
+  <script src="./script.js" defer></script>
+  <title>Student-Grade-Tracker</title>
+</head>
+<body>
+  <section>
+    <form class="form">
+      <div class="form_group">
+        <div class="input_group"> 
+          <label for="student_name">Student Name</label>
+          <input type="text" id="student_name">
+        </div>
+        <div class="input_group"> 
+          <label for="grade">Grade</label>
+          <input type="number" id="grade" maxlength="100" minlength="1">
+        </div>
+        <button class="btn" type="submit">Add</button>
+      </div>
+      <span id="error"></span>
+    </form>
+  </section>
+  <div class="grade">
+    <p>Students Average: <span id="gradeEl"></span> </p>
+  </div>
+  <div class="table_head">
+    <div class="table student_heading">
+      <p>Student</p>
+      <p>Grade</p>
+      <p></p>
+    </div>
+    <div class="" id="student_table">
+    </div>
+     <!-- <div class="student_group">
+        <p>Smooth</p>
+        <p>58</p> 
+        <input type="hidden" id="studen_id" disabled   value="125">
+        <button class="delete" value="58">&#x2715;</button>
+     </div> -->
+  </div>
+</body>
+</html>
